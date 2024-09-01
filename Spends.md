@@ -18,7 +18,7 @@ axios.post(url+`/api/users/category/spends/create/${categoryId}`, data)
 ```
 2. Delete spends
 ```
-axios.delete(url+`/api/users/category/spends/create/${userId}/${categoryId}`)
+axios.delete(url+`/api/users/category/spends/delete/${userId}/${categoryId}`)
 .then(response => {
     console.log('Response:', response.data); // Log the response data
 })
