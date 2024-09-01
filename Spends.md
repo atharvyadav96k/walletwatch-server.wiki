@@ -1,6 +1,16 @@
 # Spends
 _**To perform operation you will need userId and category**_
-1. Create spend
+1. Get all spends in Category
+```
+axios.get(url+`/api/users/category/spends/${categoryId}`)
+.then(response => {
+    console.log('Response:', response.data); // Log the response data
+})
+.catch(error => {
+    console.error('Error:', error.response ? error.response.data : error.message); // Log any error
+});
+```
+2. Create spend
 ```
 const data = {
 title: "title",
@@ -16,7 +26,7 @@ axios.post(url+`/api/users/category/spends/create/${categoryId}`, data)
     console.error('Error:', error.response ? error.response.data : error.message); // Log any error
 });
 ```
-2. Delete spends
+3. Delete spends
 ```
 axios.delete(url+`/api/users/category/spends/delete/${userId}/${categoryId}`)
 .then(response => {
